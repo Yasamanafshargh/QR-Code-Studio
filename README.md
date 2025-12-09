@@ -10,8 +10,8 @@ Unlike simple online generators, this tool ensures your data privacy (offline pr
 
 ## 📸 Screenshots | تصاویر محیط برنامه
 
-![App Screenshot](screenshots/demo.jpg)
-*(Please place a screenshot of your running app in a folder named 'screenshots' and name it 'demo.png')*
+![App Screenshot](screenshots/demo.png)
+
 
 ---
 
